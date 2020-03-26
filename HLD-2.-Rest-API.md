@@ -1124,7 +1124,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 ***
 
-## Game
+## 7. Game
 
 This controller manages games data.
 
@@ -1132,7 +1132,7 @@ This controller manages games data.
   <img src="https://imgur.com/NSmbKz5.png" title="Game Controller" width="100%" height="100%"/>
 </p>
 
-### 6.6. POST - /api/v1/game
+### 7.1. POST - /api/v1/game
 
 **Request:**
 
@@ -1186,7 +1186,7 @@ This controller manages games data.
 ]
 ```
 
-### 6.7. PUT - /api/v1/game
+### 7.2. PUT - /api/v1/game
 
 **Request:**
 
@@ -1221,7 +1221,7 @@ This controller manages games data.
 }
 ```
 
-### 6.8. DELETE - /api/v1/game
+### 7.3. DELETE - /api/v1/game
 
 **Request:**
 
@@ -1237,7 +1237,7 @@ Example: /api/v1/game?id=1
 }
 ```
 
-### 6.9. GET - /api/v1/game
+### 7.4. GET - /api/v1/game
 
 **Request:**
 
@@ -1268,7 +1268,7 @@ Example: /api/v1/game?id=1
 }
 ```
 
-### 6.10. GET - /api/v1/games
+### 7.5. GET - /api/v1/games
 
 **Request:**
 
@@ -1298,7 +1298,7 @@ Example: /api/v1/game?id=1
 ]
 ```
 
-### 6.11. POST - /api/v1/gameEvent
+### 7.6. POST - /api/v1/gameEvent
 
 **Request:**
 
@@ -1340,7 +1340,7 @@ Example: /api/v1/game?id=1
 ]
 ```
 
-### 6.12. PUT - /api/v1/gameEvent
+### 7.7. PUT - /api/v1/gameEvent
 
 **Request:**
 
@@ -1369,7 +1369,7 @@ Example: /api/v1/game?id=1
 }
 ```
 
-### 6.13. DELETE - /api/v1/gameEvent
+### 7.8. DELETE - /api/v1/gameEvent
 
 **Request:**
 
@@ -1385,7 +1385,7 @@ Example: /api/v1/gameEvent?id=1
 }
 ```
 
-### 6.14. GET - /api/v1/gameEvent
+### 7.9. GET - /api/v1/gameEvent
 
 **Request:**
 
@@ -1410,7 +1410,7 @@ Example: /api/v1/gameEvent?id=1
 }
 ```
 
-### 6.15. GET - /api/v1/gameEvents
+### 7.10. GET - /api/v1/gameEvents
 
 **Request:**
 
@@ -1437,7 +1437,7 @@ Example: /api/v1/gameEvents?id=1
 ]
 ```
 
-### 6.16. POST - /api/v1/gameAthlete
+### 7.11. POST - /api/v1/gameAthlete
 
 **Request:**
 
@@ -1469,7 +1469,7 @@ Example: /api/v1/gameEvents?id=1
 ]
 ```
 
-### 6.17. PUT - /api/v1/gameAthlete
+### 7.12. PUT - /api/v1/gameAthlete
 
 **Request:**
 
@@ -1493,7 +1493,7 @@ Example: /api/v1/gameEvents?id=1
 }
 ```
 
-### 6.18. DELETE - /api/v1/gameAthlete
+### 7.13. DELETE - /api/v1/gameAthlete
 
 **Request:**
 
@@ -1509,7 +1509,7 @@ Example: /api/v1/gameAthlete?id=1
 }
 ```
 
-### 6.19. GET - /api/v1/gameAthletes
+### 7.14. GET - /api/v1/gameAthletes
 
 **Request:**
 
@@ -1531,7 +1531,7 @@ Example: /api/v1/gameAthletes?id=1
 ]
 ```
 
-### 6.20. GET - /api/v1/gameData
+### 7.15. GET - /api/v1/gameData
 
 **Request:**
 
@@ -1648,7 +1648,7 @@ Example: /api/v1/gameData?id=1
 
 ***
 
-## 7. Image
+## 8. Image
 
 This controller manages images data.
 
@@ -1656,7 +1656,7 @@ This controller manages images data.
   <img src="https://imgur.com/4KJ0fkE.png" title="Image Controller" width="100%" height="100%"/>
 </p>
 
-### 7.1. POST - /api/v1/image
+### 8.1. POST - /api/v1/image
 
 **Request:**
 
@@ -1686,7 +1686,7 @@ This controller manages images data.
 ]
 ```
 
-### 7.2. PUT - /api/v1/image
+### 8.2. PUT - /api/v1/image
 
 **Request:**
 
@@ -1709,7 +1709,7 @@ This controller manages images data.
 }
 ```
 
-### 7.3. DELETE - /api/v1/image
+### 8.3. DELETE - /api/v1/image
 
 **Request:**
 
@@ -1725,7 +1725,7 @@ Example: /api/v1/image?id=1
 }
 ```
 
-### 7.4. GET - /api/v1/image
+### 8.4. GET - /api/v1/image
 
 **Request:**
 
@@ -1746,7 +1746,7 @@ Example: /api/v1/image?id=1
 
 ***
 
-## 8. Sport
+## 9. Sport
 
 This controller manages sports data.
 
@@ -1754,7 +1754,7 @@ This controller manages sports data.
   <img src="https://imgur.com/AQacFex.png" title="Sport Controller" width="100%" height="100%"/>
 </p>
 
-### 8.1. POST - ​/api​/v1​/sport
+### 9.1. POST - ​/api​/v1​/sport
 
 **Request:**
 
@@ -1784,7 +1784,7 @@ This controller manages sports data.
 ]
 ```
 
-### 8.2. PUT - /api​/v1​/sport
+### 9.2. PUT - /api​/v1​/sport
 
 **Request:**
 
@@ -1807,7 +1807,7 @@ This controller manages sports data.
 }
 ```
 
-### 8.3. DELETE - /api​/v1​/sport
+### 9.3. DELETE - /api​/v1​/sport
 
 **Request:**
 
@@ -1823,7 +1823,7 @@ Example: /api/v1/sport?id=1
 }
 ```
 
-### 8.4. GET - /api​/v1​/sport
+### 9.4. GET - /api​/v1​/sport
 
 **Request:**
 
@@ -1842,7 +1842,7 @@ Example: /api/v1/sport?id=1
 }
 ```
 
-### 8.5. GET - /api​/v1​/sports
+### 9.5. GET - /api​/v1​/sports
 
 **Request:**
 
@@ -1862,7 +1862,7 @@ Example: /api/v1/sport?id=1
 
 ***
 
-## 9. User
+## 10. User
 
 This controller manages users data.
 
@@ -1870,7 +1870,7 @@ This controller manages users data.
   <img src="https://imgur.com/EaHND6N.png" title="User Controller" width="100%" height="100%"/>
 </p>
 
-### 9.1. POST - /api/v1/resetPassword
+### 10.1. POST - /api/v1/resetPassword
 
 **Request:**
 
@@ -1898,7 +1898,7 @@ This controller manages users data.
 }
 ```
 
-### 9.2. POST - /api/v1/changePassword
+### 10.2. POST - /api/v1/changePassword
 
 **Request:**
 
@@ -1914,7 +1914,7 @@ Example: /api/v1/changePassword?newPassword=password
 }
 ```
 
-### 9.3. PUT - /api/v1/user
+### 10.3. PUT - /api/v1/user
 
 **Request:**
 
@@ -1942,7 +1942,7 @@ Example: /api/v1/changePassword?newPassword=password
 }
 ```
 
-### 9.4. DELETE - /api/v1/user
+### 10.4. DELETE - /api/v1/user
 
 **Request:**
 
@@ -1957,7 +1957,7 @@ Empty. The authenticated user is removed.
 }
 ```
 
-### 9.5. GET - /api/v1/user
+### 10.5. GET - /api/v1/user
 
 **Request:**
 
@@ -1980,7 +1980,7 @@ Empty. The authenticated user is returned.
 }
 ```
 
-### 9.6. GET - /api/v1/users
+### 10.6. GET - /api/v1/users
 
 **Request:**
 
