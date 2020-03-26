@@ -1,21 +1,23 @@
 # Database Schema - High Level Design
 
-**By:** Sandro Ferreira - Mar. 5, 2020
+**By:** Sandro Ferreira - Mar. 26, 2020
 
-## **Relational Model**
+## 1. Relational Model
 
 <p align="center">
   <img src="https://imgur.com/HtobexF.png" title="Database schema" width="90%" height="90%"/>
 </p>
 
-## **Considerations**
+### 1.1. Considerations
 
 * Most of the fields are marked as varchar to improve the Entity Framework flexibility.
 * The **key** field is used to uniquely identify the entity outside the eScout environment.
   * It can be used for operations like bulk operations, insertion or update of data, like athletes and teams.
   * Example: Athlete unique federation id, internal team id or any other unique value.
 
-## **User Entity**
+## 2. Database Entities
+
+### 2.1. User Entity
 
 Stores the users of eScout platform, providing the authentication capabilities.
 
@@ -30,7 +32,7 @@ Stores the users of eScout platform, providing the authentication capabilities.
 |7|created|varchar|Not Null|Setted when the row is created|
 |8|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Athlete Entity**
+### 2.2. Athlete Entity
 
 Stores the athletes, allowing the access to individual team reports.
 Each athlete can have a team associated.
@@ -55,7 +57,7 @@ Each athlete can have a team associated.
 |16|created|varchar|Not Null|Setted when the row is created|
 |17|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Club Entity**
+### 2.3. Club Entity
 
 Stores the clubs/teams.
 
@@ -76,7 +78,7 @@ Stores the clubs/teams.
 |13|created|varchar|Not Null|Setted when the row is created|
 |14|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Competition Entity**
+### 2.4. Competition Entity
 
 Stores the competitions.
 
@@ -91,7 +93,7 @@ Stores the competitions.
 |7|created|varchar|Not Null|Setted when the row is created|
 |8|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **CompetitionBoard Entity**
+### 2.5. CompetitionBoard Entity
 
 Stores the competition board of each competition.
 
@@ -112,7 +114,7 @@ Stores the competition board of each competition.
 |13|created|varchar|Not Null|Setted when the row is created|
 |14|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Event Entity**
+### 2.6. Event Entity
 
 Stores the events of each sport.
 
@@ -126,7 +128,7 @@ Stores the events of each sport.
 |6|created|varchar|Not Null|Setted when the row is created|
 |7|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **GameEvent Entity**
+### 2.7. GameEvent Entity
 
 Stores every events of a given game and athlete.
 
@@ -144,7 +146,7 @@ Stores every events of a given game and athlete.
 |10|created|varchar|Not Null|Setted when the row is created|
 |11|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **GameAthlete Entity**
+### 2.8. GameAthlete Entity
 
 Stores the athletes that will participate on a specific game.
 
@@ -157,7 +159,7 @@ Stores the athletes that will participate on a specific game.
 |5|created|varchar|Not Null|Setted when the row is created|
 |6|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Game Entity**
+### 2.9. Game Entity
 
 Stores the games.
 
@@ -183,7 +185,7 @@ Stores the games.
 |18|created|varchar|Not Null|Setted when the row is created|
 |19|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Sport Entity**
+### 2.10. Sport Entity
 
 Stores the sports supported by the solution.
 
@@ -195,7 +197,7 @@ Stores the sports supported by the solution.
 |4|created|varchar|Not Null|Setted when the row is created|
 |5|updated|varchar|Not Null|Setted every time the row is updated|
 
-## **Image Entity**
+### 2.11. Image Entity
 
 Stores every image on the solution.
 

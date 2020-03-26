@@ -6,7 +6,8 @@
 
 **By:** Sandro Ferreira - Feb. 27, 2020
 
-<br/>
+</br>
 
 ## Summary
+
 **eScout - Server** is a .NET Core web application that provides support to [eScout - Client](https://github.com/scafer/escout-client) and [eScout - Web](https://github.com/scafer/escout-web). It enables the communication with the solution database using REST endpoints.

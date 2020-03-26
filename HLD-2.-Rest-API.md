@@ -1,12 +1,12 @@
 # Rest Endpoints Requests and Responses
 
-**By:** Sandro Ferreira - Feb. 27, 2020
+**By:** Sandro Ferreira - Mar. 26, 2020
 
-## Schemas
+## 1. Schemas
 
-### **Athlete:**
+### 1.1. Athlete
 
-```json
+``` json
 {
     "id": 0,
     "key": "string",
@@ -28,18 +28,18 @@
   }
 ```
 
-### **SvcResult:**
+### 1.2. SvcResult
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **User:**
+### 1.3. User
 
-```json
+``` json
 {
   "id": 0,
   "username": "string",
@@ -54,9 +54,9 @@
 }
 ```
 
-### **AuthData:**
+### 1.4. AuthData
 
-```json
+``` json
 {
   "token": "string",
   "tokenExpirationTime": 0,
@@ -64,9 +64,9 @@
 }
 ```
 
-### **Club:**
+### 1.5. Club
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -85,9 +85,9 @@
 }
 ```
 
-### **Competition:**
+### 1.6. Competition
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -100,9 +100,9 @@
 }
 ```
 
-### **CompetitionBoard:**
+### 1.7. CompetitionBoard
 
-```json
+``` json
 {
   "id": 0,
   "position": 0,
@@ -121,9 +121,9 @@
 }
 ```
 
-### **Event:**
+### 1.8. Event
 
-```json
+``` json
 {
   "id": 0,
   "name": "string",
@@ -135,9 +135,9 @@
 }
 ```
 
-### **GameEvent:**
+### 1.9. GameEvent
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -153,9 +153,9 @@
 }
 ```
 
-### **GameAthlete:**
+### 1.10. GameAthlete
 
-```json
+``` json
   {
     "id": 0,
     "status": 0,
@@ -166,9 +166,9 @@
   }
 ```
 
-### **Sport:**
+### 1.11. **Sport:**
 
-```json
+``` json
 {
   "id": 0,
   "name": "string",
@@ -178,9 +178,9 @@
 }
 ```
 
-### **Image:**
+### 1.12. **Image:**
 
-```json
+``` json
 {
   "id": 0,
   "image": "string",
@@ -190,9 +190,9 @@
 }
 ```
 
-### **GameData:**
+### 1.13. **GameData:**
 
-```json
+``` json
 {
   "game": {
     "id": 0,
@@ -300,7 +300,7 @@
 
 ***
 
-## Athletes
+## 2. Athletes
 
 This controller manages athletes data.
 
@@ -308,7 +308,7 @@ This controller manages athletes data.
   <img src="https://imgur.com/GzipFVW.png" title="Athlete Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/athlete**
+### 2.1. POST - /api/v1/athlete
 
 This endpoint creates new athletes.
 
@@ -342,7 +342,7 @@ This endpoint creates new athletes.
 
 Returns the previous object with the primary key.
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -366,7 +366,7 @@ Returns the previous object with the primary key.
 ]
 ```
 
-### **PUT - /api/v1/athlete**
+### 2.2. PUT - /api/v1/athlete
 
 This endpoint updates existing athlete.
 
@@ -398,14 +398,14 @@ This endpoint updates existing athlete.
 
 Returns the operation result.
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/athlete**
+### 2.3. DELETE - /api/v1/athlete
 
 **Request:**
 
@@ -416,14 +416,14 @@ Example: /api/v1/athlete?id=1
 
 Returns the operation result.
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/athlete**
+### 2.4. GET - /api/v1/athlete
 
 **Request:**
 
@@ -434,7 +434,7 @@ Example: /api/v1/athlete?id=1
 
 Returns the athlete data.
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -456,7 +456,7 @@ Returns the athlete data.
 }
 ```
 
-### **GET - /api/v1/athletes**
+### 2.5. GET - /api/v1/athletes
 
 **Request:**
 
@@ -467,7 +467,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 Returns the athletes that match the query.
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -493,7 +493,7 @@ Returns the athletes that match the query.
 
 ***
 
-## Authentication
+## 3. Authentication
 
 This controller manages SignIn and SignUp requests.
 
@@ -501,11 +501,11 @@ This controller manages SignIn and SignUp requests.
   <img src="https://imgur.com/ldbvGEb.png" title="Authentication Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/signIn**
+### 3.1. POST - /api/v1/signIn
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "username": "string",
@@ -522,7 +522,7 @@ This controller manages SignIn and SignUp requests.
 
 **Response:**
 
-```json
+``` json
 {
   "token": "string",
   "tokenExpirationTime": 0,
@@ -530,11 +530,11 @@ This controller manages SignIn and SignUp requests.
 }
 ```
 
-### **POST - /api/v1/signUp**
+### 3.2. POST - /api/v1/signUp
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "username": "string",
@@ -551,14 +551,14 @@ This controller manages SignIn and SignUp requests.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/authenticated**
+### 3.3. GET - /api/v1/authenticated
 
 **Request:**
 
@@ -566,7 +566,7 @@ Empty.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
@@ -575,7 +575,7 @@ Empty.
 
 ***
 
-## Club
+## 4. Club
 
 This controller manages clubs data.
 
@@ -583,11 +583,11 @@ This controller manages clubs data.
   <img src="https://imgur.com/isX5ezX.png" title="Club Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/club**
+### 4.1. POST - /api/v1/club
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -610,7 +610,7 @@ This controller manages clubs data.
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -631,11 +631,11 @@ This controller manages clubs data.
 ]
 ```
 
-### **PUT - /api/v1/club**
+### 4.2. PUT - /api/v1/club
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -656,14 +656,14 @@ This controller manages clubs data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/club**
+### 4.3. DELETE - /api/v1/club
 
 **Request:**
 
@@ -671,14 +671,14 @@ Example: /api/v1/club?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/club**
+### 4.4. GET - /api/v1/club
 
 **Request:**
 Receives the club id.
@@ -686,7 +686,7 @@ Example: /api/v1/club?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -705,7 +705,7 @@ Example: /api/v1/club?id=1
 }
 ```
 
-### **GET - /api/v1/clubs**
+### 4.5 GET - /api/v1/clubs
 
 **Request:**
 
@@ -714,7 +714,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -737,7 +737,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 ***
 
-## Competition
+## 5. Competition
 
 This controller manages competitions data.
 
@@ -745,11 +745,11 @@ This controller manages competitions data.
   <img src="https://imgur.com/LM3dfH2.png" title="Competition Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/competition**
+### 5.1. POST - /api/v1/competition
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -766,7 +766,7 @@ This controller manages competitions data.
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -781,11 +781,11 @@ This controller manages competitions data.
 ]
 ```
 
-### **PUT - /api/v1/competition**
+### 5.2. PUT - /api/v1/competition
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -800,14 +800,14 @@ This controller manages competitions data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/competition**
+### 5.3. DELETE - /api/v1/competition
 
 **Request:**
 
@@ -816,14 +816,14 @@ Example: /api/v1/competition?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/competition**
+### 5.4. GET - /api/v1/competition
 
 **Request:**
 
@@ -832,7 +832,7 @@ Example: /api/v1/competition?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -845,7 +845,7 @@ Example: /api/v1/competition?id=1
 }
 ```
 
-### **GET - /api/v1/competitions**
+### 5.5. GET - /api/v1/competitions
 
 **Request:**
 
@@ -854,7 +854,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -869,11 +869,11 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 ]
 ```
 
-### **POST - /api/v1/competitionBoard**
+### 5.6. POST - /api/v1/competitionBoard
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -896,7 +896,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -917,11 +917,11 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 ]
 ```
 
-### **PUT - /api/v1/competitionBoard**
+### 5.7. PUT - /api/v1/competitionBoard
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "position": 0,
@@ -942,14 +942,14 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/competitionBoard**
+### 5.8. DELETE - /api/v1/competitionBoard
 
 **Request:**
 
@@ -958,14 +958,14 @@ Example: /api/v1/competitionBoard?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/competitionBoard**
+### 5.9. GET - /api/v1/competitionBoard
 
 **Request:**
 
@@ -974,7 +974,7 @@ Example: /api/v1/competitionBoard?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "position": 0,
@@ -995,7 +995,7 @@ Example: /api/v1/competitionBoard?id=1
 
 ***
 
-## Event
+## 6. Event
 
 This controller manages events data.
 
@@ -1003,11 +1003,11 @@ This controller manages events data.
   <img src="https://imgur.com/tIbxQON.png" title="Event Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/event**
+### 6.1. POST - /api/v1/event
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1023,7 +1023,7 @@ This controller manages events data.
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1037,11 +1037,11 @@ This controller manages events data.
 ]
 ```
 
-### **PUT - /api/v1/event**
+### 6.2. PUT - /api/v1/event
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "name": "string",
@@ -1055,14 +1055,14 @@ This controller manages events data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/event**
+### 6.3. DELETE - /api/v1/event
 
 **Request:**
 
@@ -1071,14 +1071,14 @@ Example: /api/v1/event?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/event**
+### 6.4. GET - /api/v1/event
 
 **Request:**
 
@@ -1087,7 +1087,7 @@ Example: /api/v1/event?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "name": "string",
@@ -1099,7 +1099,7 @@ Example: /api/v1/event?id=1
 }
 ```
 
-### **GET - /api/v1/events**
+### 6.5. GET - /api/v1/events
 
 **Request:**
 
@@ -1108,7 +1108,7 @@ Example: /api/v1/athletes?query={"fieldName": "string","condition": "string","va
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1132,11 +1132,11 @@ This controller manages games data.
   <img src="https://imgur.com/NSmbKz5.png" title="Game Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/game**
+### 6.6. POST - /api/v1/game
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1162,7 +1162,7 @@ This controller manages games data.
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1186,11 +1186,11 @@ This controller manages games data.
 ]
 ```
 
-### **PUT - /api/v1/game**
+### 6.7. PUT - /api/v1/game
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "timeStart": "string",
@@ -1214,14 +1214,14 @@ This controller manages games data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/game**
+### 6.8. DELETE - /api/v1/game
 
 **Request:**
 
@@ -1230,14 +1230,14 @@ Example: /api/v1/game?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/game**
+### 6.9. GET - /api/v1/game
 
 **Request:**
 
@@ -1246,7 +1246,7 @@ Example: /api/v1/game?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "timeStart": "string",
@@ -1268,13 +1268,13 @@ Example: /api/v1/game?id=1
 }
 ```
 
-### **GET - /api/v1/games**
+### 6.10. GET - /api/v1/games
 
 **Request:**
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1298,11 +1298,11 @@ Example: /api/v1/game?id=1
 ]
 ```
 
-### **POST - /api/v1/gameEvent**
+### 6.11. POST - /api/v1/gameEvent
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1322,7 +1322,7 @@ Example: /api/v1/game?id=1
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1340,11 +1340,11 @@ Example: /api/v1/game?id=1
 ]
 ```
 
-### **PUT - /api/v1/gameEvent**
+### 6.12. PUT - /api/v1/gameEvent
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -1362,14 +1362,14 @@ Example: /api/v1/game?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/gameEvent**
+### 6.13. DELETE - /api/v1/gameEvent
 
 **Request:**
 
@@ -1378,14 +1378,14 @@ Example: /api/v1/gameEvent?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/gameEvent**
+### 6.14. GET - /api/v1/gameEvent
 
 **Request:**
 
@@ -1394,7 +1394,7 @@ Example: /api/v1/gameEvent?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "key": "string",
@@ -1410,7 +1410,7 @@ Example: /api/v1/gameEvent?id=1
 }
 ```
 
-### **GET - /api/v1/gameEvents**
+### 6.15. GET - /api/v1/gameEvents
 
 **Request:**
 
@@ -1419,7 +1419,7 @@ Example: /api/v1/gameEvents?id=1
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1437,11 +1437,11 @@ Example: /api/v1/gameEvents?id=1
 ]
 ```
 
-### **POST - /api/v1/gameAthlete**
+### 6.16. POST - /api/v1/gameAthlete
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1456,7 +1456,7 @@ Example: /api/v1/gameEvents?id=1
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1469,11 +1469,11 @@ Example: /api/v1/gameEvents?id=1
 ]
 ```
 
-### **PUT - /api/v1/gameAthlete**
+### 6.17. PUT - /api/v1/gameAthlete
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "status": 0,
@@ -1486,14 +1486,14 @@ Example: /api/v1/gameEvents?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/gameAthlete**
+### 6.18. DELETE - /api/v1/gameAthlete
 
 **Request:**
 
@@ -1502,14 +1502,14 @@ Example: /api/v1/gameAthlete?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/gameAthletes**
+### 6.19. GET - /api/v1/gameAthletes
 
 **Request:**
 
@@ -1518,7 +1518,7 @@ Example: /api/v1/gameAthletes?id=1
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1531,7 +1531,7 @@ Example: /api/v1/gameAthletes?id=1
 ]
 ```
 
-### **GET - /api/v1/gameData**
+### 6.20. GET - /api/v1/gameData
 
 **Request:**
 
@@ -1540,7 +1540,7 @@ Example: /api/v1/gameData?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "game": {
     "id": 0,
@@ -1648,7 +1648,7 @@ Example: /api/v1/gameData?id=1
 
 ***
 
-## Image
+## 7. Image
 
 This controller manages images data.
 
@@ -1656,11 +1656,11 @@ This controller manages images data.
   <img src="https://imgur.com/4KJ0fkE.png" title="Image Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/image**
+### 7.1. POST - /api/v1/image
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1674,7 +1674,7 @@ This controller manages images data.
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1686,11 +1686,11 @@ This controller manages images data.
 ]
 ```
 
-### **PUT - /api/v1/image**
+### 7.2. PUT - /api/v1/image
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "image": "string",
@@ -1702,14 +1702,14 @@ This controller manages images data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/image**
+### 7.3. DELETE - /api/v1/image
 
 **Request:**
 
@@ -1718,14 +1718,14 @@ Example: /api/v1/image?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/image**
+### 7.4. GET - /api/v1/image
 
 **Request:**
 
@@ -1734,7 +1734,7 @@ Example: /api/v1/image?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "image": "string",
@@ -1746,7 +1746,7 @@ Example: /api/v1/image?id=1
 
 ***
 
-## Sport
+## 8. Sport
 
 This controller manages sports data.
 
@@ -1754,11 +1754,11 @@ This controller manages sports data.
   <img src="https://imgur.com/AQacFex.png" title="Sport Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - ​/api​/v1​/sport**
+### 8.1. POST - ​/api​/v1​/sport
 
 **Request:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1772,7 +1772,7 @@ This controller manages sports data.
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1784,11 +1784,11 @@ This controller manages sports data.
 ]
 ```
 
-### **PUT - /api​/v1​/sport**
+### 8.2. PUT - /api​/v1​/sport
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "name": "string",
@@ -1800,14 +1800,14 @@ This controller manages sports data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api​/v1​/sport**
+### 8.3. DELETE - /api​/v1​/sport
 
 **Request:**
 
@@ -1816,14 +1816,14 @@ Example: /api/v1/sport?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api​/v1​/sport**
+### 8.4. GET - /api​/v1​/sport
 
 **Request:**
 
@@ -1832,7 +1832,7 @@ Example: /api/v1/sport?id=1
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "name": "string",
@@ -1842,13 +1842,13 @@ Example: /api/v1/sport?id=1
 }
 ```
 
-### **GET - /api​/v1​/sports**
+### 8.5. GET - /api​/v1​/sports
 
 **Request:**
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,
@@ -1862,7 +1862,7 @@ Example: /api/v1/sport?id=1
 
 ***
 
-## User
+## 9. User
 
 This controller manages users data.
 
@@ -1870,11 +1870,11 @@ This controller manages users data.
   <img src="https://imgur.com/EaHND6N.png" title="User Controller" width="100%" height="100%"/>
 </p>
 
-### **POST - /api/v1/resetPassword**
+### 9.1. POST - /api/v1/resetPassword
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "username": "string",
@@ -1891,14 +1891,14 @@ This controller manages users data.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **POST - /api/v1/changePassword**
+### 9.2. POST - /api/v1/changePassword
 
 **Request:**
 
@@ -1907,18 +1907,18 @@ Example: /api/v1/changePassword?newPassword=password
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **PUT - /api/v1/user**
+### 9.3. PUT - /api/v1/user
 
 **Request:**
 
-```json
+``` json
 {
   "id": 0,
   "username": "string",
@@ -1935,14 +1935,14 @@ Example: /api/v1/changePassword?newPassword=password
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **DELETE - /api/v1/user**
+### 9.4. DELETE - /api/v1/user
 
 **Request:**
 
@@ -1950,14 +1950,14 @@ Empty. The authenticated user is removed.
 
 **Response:**
 
-```json
+``` json
 {
   "errorCode": 0,
   "errorMessage": "string"
 }
 ```
 
-### **GET - /api/v1/user**
+### 9.5. GET - /api/v1/user
 
 **Request:**
 
@@ -1965,7 +1965,7 @@ Empty. The authenticated user is returned.
 
 **Response:**
 
-```json
+``` json
 {
   "id": 0,
   "username": "string",
@@ -1980,13 +1980,13 @@ Empty. The authenticated user is returned.
 }
 ```
 
-### **GET - /api/v1/users**
+### 9.6. GET - /api/v1/users
 
 **Request:**
 
 **Response:**
 
-```json
+``` json
 [
   {
     "id": 0,

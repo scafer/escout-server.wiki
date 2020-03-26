@@ -12,7 +12,7 @@
 * [Visual Studio](https://visualstudio.microsoft.com/)
 * [Docker desktop](https://www.docker.com/products/docker-desktop)
 
-## Creating a new release:
+## 1. Creating a new release
 
 To create a new release of your application execute the following command on the project solution directory (where the .sln file is).
 
@@ -23,7 +23,7 @@ dotnet publish -c Release
 The new release is now created, navigate to the following path to find it:
 > .\bin\release\netcoreapp3.1\publish
 
-## Creating a docker file:
+## 2. Creating a docker file
 
 On the publish folder create a new file and name it: **Dockerfile**
 
@@ -36,7 +36,7 @@ COPY . .
 CMD ASPNETCORE_URLS=http://*:$PORT dotnet escout.dll
 ````
 
-## Publishing the application to Heroku:
+## 3. Publishing the application to Heroku
 
 Run the following commands to login into your Heroku account and deploy the app. You'll be prompted to enter any key to go to your web browser to complete login. The CLI will then log you in automatically.
 
