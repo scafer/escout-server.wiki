@@ -4,40 +4,7 @@
 
 ## 1. Schemas
 
-### 1.1. Athlete
-
-``` json
-{
-    "id": 0,
-    "key": "string",
-    "name": "string",
-    "fullname": "string",
-    "birthDate": "string",
-    "birthPlace": "string",
-    "citizenship": "string",
-    "height": 0,
-    "weight": 0,
-    "position": "string",
-    "agent": "string",
-    "currentInternational": "string",
-    "status": "string",
-    "clubId": 0,
-    "imageId": 0,
-    "created": "string",
-    "updated": "string"
-  }
-```
-
-### 1.2. SvcResult
-
-``` json
-{
-  "errorCode": 0,
-  "errorMessage": "string"
-}
-```
-
-### 1.3. User
+### 1.1. User
 
 ``` json
 {
@@ -54,13 +21,47 @@
 }
 ```
 
-### 1.4. AuthData
+### 1.2. AuthData
 
 ``` json
 {
   "token": "string",
   "tokenExpirationTime": 0,
   "id": "string"
+}
+```
+
+### 1.3. SvcResult
+
+``` json
+{
+  "errorCode": 0,
+  "errorMessage": "string"
+}
+```
+
+### 1.4. Athlete
+
+``` json
+{
+  "id": 0,
+  "key": "string",
+  "name": "string",
+  "fullname": "string",
+  "birthDate": "string",
+  "birthPlace": "string",
+  "citizenship": "string",
+  "height": 0,
+  "weight": 0,
+  "position": "string",
+  "positionKey": 0,
+  "agent": "string",
+  "currentInternational": "string",
+  "status": "string",
+  "clubId": 0,
+  "imageId": 0,
+  "created": "string",
+  "updated": "string"
 }
 ```
 
@@ -126,12 +127,13 @@
 ``` json
 {
   "id": 0,
+  "key": "string",
   "name": "string",
   "description": "string",
   "sportId": 0,
   "imageId": 0,
-  "created": 0,
-  "updated": 0
+  "created": "string",
+  "updated": "string"
 }
 ```
 
@@ -156,17 +158,30 @@
 ### 1.10. GameAthlete
 
 ``` json
-  {
-    "id": 0,
-    "status": 0,
-    "gameId": 0,
-    "athleteId": 0,
-    "created": "string",
-    "updated": "string"
-  }
+{
+  "id": 0,
+  "status": 0,
+  "gameId": 0,
+  "athleteId": 0,
+  "created": "string",
+  "updated": "string"
+}
 ```
 
-### 1.11. **Sport:**
+### 1.11. GameUser
+
+``` json
+{
+  "id": 0,
+  "userId": 0,
+  "gameId": 0,
+  "athleteId": 0,
+  "created": "string",
+  "updated": "string"
+}
+```
+
+### 1.12. **Sport:**
 
 ``` json
 {
@@ -178,7 +193,7 @@
 }
 ```
 
-### 1.12. **Image:**
+### 1.13. **Image:**
 
 ``` json
 {
@@ -190,7 +205,7 @@
 }
 ```
 
-### 1.13. **GameData:**
+### 1.14. **GameData:**
 
 ``` json
 {
@@ -205,6 +220,8 @@
     "homePenaltyScore": 0,
     "visitorPenaltyScore": 0,
     "status": 0,
+    "type": "string",
+    "location": "string",
     "homeId": 0,
     "visitorId": 0,
     "competitionId": 0,
@@ -250,6 +267,7 @@
       "height": 0,
       "weight": 0,
       "position": "string",
+      "positionKey": 0,
       "agent": "string",
       "currentInternational": "string",
       "status": "string",
@@ -272,12 +290,13 @@
   "events": [
     {
       "id": 0,
+      "key": "string",
       "name": "string",
       "description": "string",
       "sportId": 0,
       "imageId": 0,
-      "created": 0,
-      "updated": 0
+      "created": "string",
+      "updated": "string"
     }
   ],
   "gameEvents": [
