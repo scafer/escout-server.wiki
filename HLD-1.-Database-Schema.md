@@ -5,7 +5,7 @@
 ## 1. Relational Model
 
 <p align="center">
-  <img src="https://imgur.com/HtobexF.png" title="Database schema" width="90%" height="90%"/>
+  <img src="https://i.imgur.com/Yi6KrxK.png" title="Database schema" width="90%" height="90%"/>
 </p>
 
 ### 1.1. Considerations
@@ -29,8 +29,10 @@ Stores the users of eScout platform, providing the authentication capabilities.
 |4|email|varchar|Not Null, Unique||
 |5|accessLevel|int|Not Null, default '0'|Defines the authenticated user acessLevel, used to filter the user capabilities|
 |6|notifications|int|Not Null, default '0'|User notifications agreement. **0** stands for not subscribed to notifications, and **1** means that the user subscribed to notifications |
-|7|created|varchar|Not Null|Setted when the row is created|
-|8|updated|varchar|Not Null|Setted every time the row is updated|
+|7|status|int|default '0'||
+|8|imageId|int||References Image Entity|
+|9|created|varchar|Not Null|Setted when the row is created|
+|10|updated|varchar|Not Null|Setted every time the row is updated|
 
 ### 2.2. Athlete Entity
 
@@ -49,13 +51,14 @@ Each athlete can have a team associated.
 |8|height|float|||
 |9|weight|float|||
 |10|position|varchar|||
-|11|agent|varchar|||
-|12|currentInternational|varchar|||
-|13|status|varchar|||
-|14|clubId|int|Foreign Key|References Club Entity|
-|15|imageId|int|Foreign Key|References Image Entity|
-|16|created|varchar|Not Null|Setted when the row is created|
-|17|updated|varchar|Not Null|Setted every time the row is updated|
+|11|positionKey|int|default '0'||
+|12|agent|varchar|||
+|13|currentInternational|varchar|||
+|14|status|varchar|||
+|15|clubId|int|Foreign Key|References Club Entity|
+|16|imageId|int|Foreign Key|References Image Entity|
+|17|created|varchar|Not Null|Setted when the row is created|
+|18|updated|varchar|Not Null|Setted every time the row is updated|
 
 ### 2.3. Club Entity
 
@@ -121,12 +124,13 @@ Stores the events of each sport.
 |#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
-|2|name|varchar|Not Null||
-|3|description|varchar|||
-|4|sportId|int|Foreign Key, Not Null|References Sport Entity|
-|5|imageId|int|Foreign Key|References Image Entity|
-|6|created|varchar|Not Null|Setted when the row is created|
-|7|updated|varchar|Not Null|Setted every time the row is updated|
+|2|key|varchar|Unique|Uniquely identifies the Event outside the database|
+|3|name|varchar|Not Null||
+|4|description|varchar|||
+|5|sportId|int|Foreign Key, Not Null|References Sport Entity|
+|6|imageId|int|Foreign Key|References Image Entity|
+|7|created|varchar|Not Null|Setted when the row is created|
+|8|updated|varchar|Not Null|Setted every time the row is updated|
 
 ### 2.7. GameEvent Entity
 
@@ -159,7 +163,20 @@ Stores the athletes that will participate on a specific game.
 |5|created|varchar|Not Null|Setted when the row is created|
 |6|updated|varchar|Not Null|Setted every time the row is updated|
 
-### 2.9. Game Entity
+### 2.9. GameUser Entity
+
+Stores the usersthat will participate on a specific game.
+
+|#|Name|Type|Properties|Description|
+|---|---|---|---|---|
+|1|id|int|Primary Key, Auto Increment||
+|2|userId|int|Foreign Key|References User Entity|
+|3|gameId|int|Foreign Key|References Game Entity|
+|4|athleteId|int|Foreign Key|References Athlete Entity|
+|5|created|varchar|Not Null|Setted when the row is created|
+|6|updated|varchar|Not Null|Setted every time the row is updated|
+
+### 2.10. Game Entity
 
 Stores the games.
 
@@ -185,7 +202,7 @@ Stores the games.
 |18|created|varchar|Not Null|Setted when the row is created|
 |19|updated|varchar|Not Null|Setted every time the row is updated|
 
-### 2.10. Sport Entity
+### 2.11. Sport Entity
 
 Stores the sports supported by the solution.
 
@@ -197,7 +214,7 @@ Stores the sports supported by the solution.
 |4|created|varchar|Not Null|Setted when the row is created|
 |5|updated|varchar|Not Null|Setted every time the row is updated|
 
-### 2.11. Image Entity
+### 2.12. Image Entity
 
 Stores every image on the solution.
 
