@@ -89,7 +89,7 @@ Start the container:
 docker start sonarqube
 ```
 
-Access Sonar Qube with the following URL: <https://localhost:9000>
+Access Sonar Qube with the following URL: <http://localhost:9000>
 
 |**Login details:**||
 |---|---|
