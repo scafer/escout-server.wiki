@@ -1,7 +1,7 @@
 # eScout - Server
 
 <a href="#">
-    <img src="https://github.com/scafer/ereferee-client/blob/master/ereferee/ereferee.Android/Resources/drawable/ereferee_icon.png?raw=true" align="right" width="10%" height="10%"/>
+    <img src="resources/images/escout-logo_icon-BLUE.svg" align="right" width="10%" height="10%"/>
 </a>
 
 **By:** Sandro Ferreira - Feb. 27, 2020
@@ -10,4 +10,4 @@
 
 ## Summary
 
-**eScout - Server** is a .NET Core web application that provides support to [eScout - Client](https://github.com/scafer/escout-client) and [eScout - Web](https://github.com/scafer/escout-web). It enables the communication with the solution database using REST endpoints.
+**eScout - Server** is a .NET Core web application that provides support to [eScout - Mobile](https://github.com/scafer/escout-mobile) and [eScout - Web](https://github.com/scafer/escout-web). It enables the communication with the solution database using REST endpoints.

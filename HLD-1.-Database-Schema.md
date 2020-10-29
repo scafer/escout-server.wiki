@@ -5,7 +5,7 @@
 ## 1. Relational Model
 
 <p align="center">
-  <img src="images/escout_server_database_schema.png" title="Database schema" width="90%" height="90%"/>
+  <img src="resources/images/escout_server_database_schema.png" title="Database schema" width="90%" height="90%"/>
 </p>
 
 ### 1.1. Considerations
