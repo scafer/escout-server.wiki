@@ -21,7 +21,7 @@
 
 Stores the users of eScout platform, providing the authentication capabilities.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|username|varchar|Not Null, Unique||
@@ -39,7 +39,7 @@ Stores the users of eScout platform, providing the authentication capabilities.
 Stores the athletes, allowing the access to individual team reports.
 Each athlete can have a team associated.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|key|varchar|Unique|Uniquely identifies the athlete outside the database|
@@ -64,7 +64,7 @@ Each athlete can have a team associated.
 
 Stores the clubs/teams.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|key|varchar|Unique|Uniquely identifies the club outside the database|
@@ -85,7 +85,7 @@ Stores the clubs/teams.
 
 Stores the competitions.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|key|varchar|Unique|Uniquely identifies the competition outside the database|
@@ -100,7 +100,7 @@ Stores the competitions.
 
 Stores the competition board of each competition.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|position|int|||
@@ -121,12 +121,12 @@ Stores the competition board of each competition.
 
 Stores the events of each sport.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|key|varchar|Unique|Uniquely identifies the Event outside the database|
 |3|name|varchar|Not Null||
-|4|deion|varchar|||
+|4|Description|varchar|||
 |5|sportId|int|Foreign Key, Not Null|References Sport Entity|
 |6|imageId|int|Foreign Key|References Image Entity|
 |7|created|varchar|Not Null|Setted when the row is created|
@@ -136,13 +136,13 @@ Stores the events of each sport.
 
 Stores every events of a given game and athlete.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|key|varchar|Not Null, Unique|Unique generated when the event is registred on the device, allowing the syncronization of events between local and remote databases|
 |3|time|varchar|Not Null|UTC Time (yyyy/MM/dd HH:mm:ss)|
 |4|gameTime|varchar||Game minutes after start (mm:ss)|
-|5|eventDeion|varchar||Optional notes about the event|
+|5|eventDescription|varchar||Optional notes about the event|
 |6|gameId|int|Foreign Key|References Game Entity|
 |7|eventId|int|Foreign Key|References Event Entity|
 |8|athleteId|int|Foreign Key|References Athlete Entity|
@@ -155,7 +155,7 @@ Stores every events of a given game and athlete.
 
 Stores the athletes that will participate on a specific game.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|status|int|Default '0'|**0** - starting; **1** - substitute|
@@ -168,7 +168,7 @@ Stores the athletes that will participate on a specific game.
 
 Stores the usersthat will participate on a specific game.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|userId|int|Foreign Key|References User Entity|
@@ -181,7 +181,7 @@ Stores the usersthat will participate on a specific game.
 
 Stores the games.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|timeStart|varchar||Game start time. UTC time (yyyy/MM/dd HH:mm:ss)|
@@ -207,7 +207,7 @@ Stores the games.
 
 Stores the sports supported by the solution.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|name|varchar|Not Null, Unique||
@@ -219,10 +219,25 @@ Stores the sports supported by the solution.
 
 Stores every image on the solution.
 
-|#|Name|Type|Properties|Deion|
+|#|Name|Type|Properties|Description|
 |---|---|---|---|---|
 |1|id|int|Primary Key, Auto Increment||
 |2|image|varchar||Binary string with the image data|
 |3|imageUrl|varchar||External image url|
 |4|created|varchar|Not Null|Setted when the row is created|
 |5|updated|varchar|Not Null|Setted every time the row is updated|
+
+### 2.13 Favorites Entity
+
+Stores user favorite elements
+
+|#|Name|Type|Properties|Description|
+|---|---|---|---|---|
+|1|id|int|Primary Key, Auto Increment||
+|2|userId|int|Foreign Key|References User Entity|
+|3|athleteId|int|Foreign Key|References Athlete Entity|
+|4|clubId|int|Foreign Key|References Club Entity|
+|5|competitionId|int|Foreign Key|References Competition Entity|
+|6|gameId|int|Foreign Key|References Game Entity|
+|7|created|varchar|Not Null|Setted when the row is created|
+|8|updated|varchar|Not Null|Setted every time the row is updated|
