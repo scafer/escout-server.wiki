@@ -56,19 +56,13 @@ The environment variables are setted on the launchSettings.json property file. E
 
 ## 2. PostgreSQL on Docker
 
-### 2.1. Create Data Volume Container
-
-``` docker
-docker create -v /var/lib/postgresql/data --name postgres-data busybox
-```
-
-### 2.2. Create Postgresql container
+### 2.1. Create Postgresql container
 
 ``` Dockerfile
-docker run --name postgres -p 5432:5432 -e POSTGRES_PASSWORD=password -d --volumes-from postgres-data postgres
+docker run --name postgres -p 5432:5432 -e POSTGRES_PASSWORD=password -d postgres
 ```
 
-### 2.3. Database Schema
+### 2.2. Database Schema
 
 Create the database schema using the [Database.sql](https://github.com/scafer/escout-server/blob/master/resources/database.sql) file available on the resources folder.
 
