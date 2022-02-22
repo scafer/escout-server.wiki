@@ -1,1 +1,1 @@
-Copyright © 2018-2020 | eScout
+Copyright © 2018-2022 | eScout
